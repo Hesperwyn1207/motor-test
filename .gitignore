@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+motor_gui_*.csv
+motor_test_*.csv
+*.ulg
